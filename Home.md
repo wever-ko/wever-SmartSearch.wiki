@@ -18,7 +18,7 @@ Welcome to the wever-SmartSearch wiki!
 | UI 키워드 | Code 키워드 | 기능 | 데이터 타입 |
 | :-----: | :-----: | :-----: | :-----: |
 | 사이트 | site | 특정 사이트 내에서 검색 | String |
-| 파일 | type | 특정 형식의 파일만 검색 <br> (.pdf, .ps, .dwf, .kml, .kmz, .xls, .ppt, .doc, .rtf, .swf)| Array<String> |
+| 파일 | type | 특정 형식의 파일만 검색 <br> (.pdf, .ps, .dwf, .kml, .kmz, .xls, .ppt, .doc, .rtf, .swf)| String |
 
 ## Youtube
 | UI 키워드 | Code 키워드 | 기능 | 데이터 타입 |
