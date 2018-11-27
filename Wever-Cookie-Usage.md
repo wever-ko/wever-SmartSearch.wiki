@@ -1,7 +1,7 @@
 ## Wever Cookie
 --------
 
-1. Usage
+### Usage
  * functions
 ```javascript
   weverCookie.set(key, value, expire days); // set data into cookie.
