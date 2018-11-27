@@ -1,4 +1,4 @@
 Welcome to the wever-SmartSearch wiki!
 
 [Operators](https://github.com/wever-ko/wever-SmartSearch/wiki/Search-Operators)  
-[Cookie-Usage](https://github.com/wever-ko/wever-SmartSearch/wiki/Youtube-검색-연산자)  
+[Cookie-Usage](https://github.com/wever-ko/wever-SmartSearch/wiki/Wever-Cookie-Usage)  
