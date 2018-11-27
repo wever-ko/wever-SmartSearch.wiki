@@ -2,14 +2,14 @@
 --------
 
 1. Usage
-  * functions
+ * functions
 ```javascript
   weverCookie.set(key, value, expire days); // set data into cookie.
   weverCookie.get(key);                     // get value from cookie by key.
   weverCookie.delete(key);                  // delete value from cookie by key.
 ```
 
-2. Example
+ * Example
 ```javascript
   weverCookie.set('naver', {
         basic: 'wever',
