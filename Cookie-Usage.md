@@ -4,19 +4,29 @@
 ### Usage
  * functions
 ```javascript
-  Cookie.set(key, value, expire days); // set data into cookie.
-  Cookie.get(key);                     // get value from cookie by key.
-  Cookie.delete(key);                  // delete value from cookie by key.
+  Cookie.set(key, value);   // set data into cookie.
+  Cookie.get();             // get value from cookie.
+  Cookie.delete(key);       // delete value from cookie by key.
 ```
 
  * Example
 ```javascript
-  Cookie.set('naver', {
-      basic: 'wever',
-      include: ['jeong'],
-      exclude: ['yeon', 'lee'] }
-      , 365
+
+  Cookie.set('history', {
+      naver: ['query1', 'query2', 'query3'],
+      google: ['query1'],
+      youtube: ['query1', 'query2'] }
      };
-  document.write(Cookie.get('naver')); // return object.
-  Cookie.delete('naver');
+
+  /*
+   * return object as, 
+   * { 
+   *   naver: ['query1', 'query2', 'query3'],
+   *   google: ['query1'],
+   *   youtube: ['query1', 'query2'] 
+   * }
+   */
+  Cookie.get();
+
+  Cookie.delete('history');
 ```
